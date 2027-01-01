@@ -69,7 +69,7 @@ Developed an interactive dashboard using Plotly and Dash.
 
 ## Project Files
 
-- `Automobile_Sales_Recession_Analysis.ipynb` – Data analysis and visualizations.
+- `DV0101EN_labs_v6_Final Project_DV0101EN-Final-Assign-Part1 (2).ipynb` – Data analysis and visualizations.
 - `DV0101EN-Final-Assign-Part-2-Questions.py` – Dashboard source code, if included.
 - `screenshots/` – Dashboard and visualization screenshots.
 
